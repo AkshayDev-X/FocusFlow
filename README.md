@@ -83,7 +83,7 @@ Working on FocusFlow helped me get hands-on experience with:
 
 ## 👨‍💻 Developer
 
-**Akshay**
+**Muthyala Akshay**
 
 IIIT Lucknow | Computer Science and Artificial Intelligence
 
